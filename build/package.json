@@ -1,0 +1,14 @@
+{
+  "name": "codemirror-editor-build",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "codemirror": "^6.0.1",
+    "@codemirror/lang-html": "^6.4.0",
+    "@codemirror/lang-css": "^6.3.0",
+    "@codemirror/lang-javascript": "^6.2.0",
+    "esbuild": "^0.24.0"
+  }
+}

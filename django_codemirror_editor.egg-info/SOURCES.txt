@@ -1,0 +1,11 @@
+LICENSE
+pyproject.toml
+codemirror_editor/__init__.py
+codemirror_editor/apps.py
+codemirror_editor/fields.py
+codemirror_editor/widgets.py
+django_codemirror_editor.egg-info/PKG-INFO
+django_codemirror_editor.egg-info/SOURCES.txt
+django_codemirror_editor.egg-info/dependency_links.txt
+django_codemirror_editor.egg-info/requires.txt
+django_codemirror_editor.egg-info/top_level.txt
